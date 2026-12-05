@@ -321,7 +321,7 @@ function setupGardenReplay() {
 function setupPWA() {
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('service-worker.js').catch((error) => {
+      navigator.serviceWorker.register('service-worker.js?v=9').catch((error) => {
         console.warn('Service worker registration failed:', error);
       });
     });
