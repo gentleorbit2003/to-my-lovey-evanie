@@ -17,7 +17,7 @@ const CONFIG = {
 };
 
 const PHOTO_DATA = [
-  { src: 'photo-01.webp', caption: 'The flowers I brought you. I still remember sharing that little moment with you. ♡', alt: 'A selfie together with a bouquet of blue flowers' },
+  { src: 'photo-01.webp', caption: 'The flowers you bought me for my hard hatting as a PhilSA intern. I still remember how much that gesture meant to me, Love. ♡', alt: 'A selfie together with the blue flowers you bought me for my PhilSA internship hard hatting' },
   { src: 'photo-02.webp', caption: 'The first time I saw you at Redemptorist Church. You looked like an angel the moment I laid my eyes on you.', alt: 'A photograph connected to our first meeting at Redemptorist Church' },
   { src: 'photo-03.webp', caption: 'Our first night out, going home late after roaming around Davao together. I loved having that time with you.', alt: 'Our first night out together, with Davao lights behind us' },
   { src: 'photo-04.webp', caption: 'Our day in Samal felt like our own little Summer Paradise. The blue sea, the ride, and having you beside me made it a day I still wish I could relive.', alt: 'Our island trip to Samal, together on a blue jet ski' },
