@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'lovey-evanie-v8-youtube';
+const CACHE_NAME = 'lovey-evanie-v9-youtube';
 const CORE_ASSETS = [
   './',
   './index.html',
